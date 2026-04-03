@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-cta: var(--cta);
+  --color-cta-foreground: var(--cta-foreground);
+  --color-ocean: var(--ocean);
+  --color-teal: var(--teal);
+  --color-seafoam: var(--seafoam);
+  --color-ink: var(--ink);
+  --color-section-alt: var(--section-alt);
+  --color-sand: var(--background);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-jakarta);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.375rem;
+
+  /* Brand palette — No Ka 'Oi */
+  --background: #F7F9F8;           /* Soft White */
+  --foreground: #1F3E5A;           /* Primary Navy */
+  --card: #FFFFFF;
+  --card-foreground: #1F3E5A;
+  --popover: #FFFFFF;
+  --popover-foreground: #1F3E5A;
+  --primary: #1F3E5A;              /* Primary Navy */
+  --primary-foreground: #F7F9F8;
+  --secondary: #EEF2F1;
+  --secondary-foreground: #1F3E5A;
+  --muted: #5E7A8A;
+  --muted-foreground: #5E7A8A;
+  --accent: #EEF2F1;
+  --accent-foreground: #1F3E5A;
+  --destructive: #DC3545;
+  --border: #D4DDD9;
+  --input: #D4DDD9;
+  --ring: #2F7F7A;                 /* Ocean Teal */
+  --cta: #2F7F7A;                  /* Ocean Teal — primary CTA */
+  --cta-foreground: #FFFFFF;
+  --ocean: #1F3E5A;                /* Primary Navy */
+  --teal: #2F7F7A;                 /* Ocean Teal */
+  --seafoam: #A7C9C6;             /* Light Seafoam */
+  --ink: #0F2233;                  /* Deep Ink */
+  --section-alt: #EEF2F1;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  a:focus-visible {
+    @apply outline-none ring-2 ring-ring/50 ring-offset-2 ring-offset-background;
+  }
+  [data-slot="input"],
+  [data-slot="textarea"],
+  [data-slot="button"],
+  [data-slot="select-trigger"] {
+    @apply shadow-none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+}
+
+@keyframes carousel {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.animate-carousel {
+  animation: carousel 40s linear infinite;
+}
+
+.animate-carousel:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
