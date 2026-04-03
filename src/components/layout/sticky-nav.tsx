@@ -68,14 +68,23 @@ export function StickyNav() {
           </Button>
         </div>
 
-        {/* Mobile hamburger */}
-        <button
-          onClick={() => setMobileOpen((prev) => !prev)}
-          className="cursor-pointer text-white md:hidden"
-          aria-label={mobileOpen ? "Close menu" : "Open menu"}
-        >
-          {mobileOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
+        {/* Mobile: phone + hamburger */}
+        <div className="flex items-center gap-3 md:hidden">
+          <a
+            href={`tel:${company.phone.replace(/\D/g, "")}`}
+            className="flex h-10 w-10 items-center justify-center text-white"
+            aria-label="Call us"
+          >
+            <Phone size={20} />
+          </a>
+          <button
+            onClick={() => setMobileOpen((prev) => !prev)}
+            className="flex h-10 w-10 cursor-pointer items-center justify-center text-white"
+            aria-label={mobileOpen ? "Close menu" : "Open menu"}
+          >
+            {mobileOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
+        </div>
       </nav>
 
       {/* Mobile menu */}
@@ -86,14 +95,22 @@ export function StickyNav() {
               key={item.href}
               href={item.href}
               onClick={() => setMobileOpen(false)}
-              className="block py-3 text-sm font-medium text-white/70 transition-colors hover:text-white"
+              className="block py-3.5 text-base font-medium text-white/70 transition-colors hover:text-white"
             >
               {item.label}
             </a>
           ))}
+          <a
+            href={`tel:${company.phone.replace(/\D/g, "")}`}
+            onClick={() => setMobileOpen(false)}
+            className="flex items-center gap-2 py-3.5 text-base font-medium text-white/70 transition-colors hover:text-white"
+          >
+            <Phone size={16} />
+            {company.phone}
+          </a>
           <Button
             asChild
-            className="mt-2 w-full bg-cta text-cta-foreground hover:bg-cta/90 cursor-pointer"
+            className="mt-3 w-full bg-cta text-cta-foreground hover:bg-cta/90 cursor-pointer"
           >
             <a href="#quote" onClick={() => setMobileOpen(false)}>
               Get a Quote

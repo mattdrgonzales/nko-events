@@ -44,7 +44,7 @@ export function Hero() {
                 className="h-28 w-28 sm:h-36 sm:w-36 lg:h-40 lg:w-40"
                 priority
               />
-              <h1 className="mt-6 font-display text-3xl font-extrabold leading-[1.12] tracking-tight text-ocean sm:text-4xl">
+              <h1 className="mt-6 font-display text-3xl font-extrabold leading-snug tracking-tight text-ocean sm:text-4xl">
                 San Diego&apos;s #1 Event Cleanup Service
               </h1>
               <p className="mt-4 text-base leading-relaxed text-muted sm:text-lg">
@@ -55,7 +55,7 @@ export function Hero() {
                 <Button
                   asChild
                   size="lg"
-                  className="bg-cta text-cta-foreground hover:bg-cta/90 cursor-pointer text-base"
+                  className="w-full bg-cta text-cta-foreground hover:bg-cta/90 cursor-pointer text-base sm:w-auto"
                 >
                   <a href="#quote">Get a Free Quote</a>
                 </Button>
@@ -63,7 +63,7 @@ export function Hero() {
                   asChild
                   variant="outline"
                   size="lg"
-                  className="cursor-pointer text-base"
+                  className="w-full cursor-pointer text-base sm:w-auto"
                 >
                   <a href="#services">Our Services</a>
                 </Button>

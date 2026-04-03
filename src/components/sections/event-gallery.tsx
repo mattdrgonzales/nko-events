@@ -41,14 +41,14 @@ export function EventGallery() {
       {/* Infinite scrolling carousel */}
       <div className="relative">
         {/* Fade edges */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-background to-transparent" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-background to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-8 bg-gradient-to-r from-background to-transparent sm:w-16" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-8 bg-gradient-to-l from-background to-transparent sm:w-16" />
 
         <div className="flex w-max animate-carousel gap-5">
           {loopPhotos.map((photo, i) => (
             <div
               key={`${photo.src}-${i}`}
-              className="relative h-48 w-72 shrink-0 overflow-hidden sm:h-56 sm:w-80 md:h-64 md:w-96"
+              className="relative h-44 w-60 shrink-0 overflow-hidden sm:h-56 sm:w-80 md:h-64 md:w-96"
               style={{ borderRadius: "var(--radius)" }}
             >
               <Image

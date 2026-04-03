@@ -40,7 +40,7 @@ export function Services() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-60px" }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className="border border-border bg-card p-8 transition-shadow hover:shadow-sm"
+                className="border border-border bg-card p-6 transition-shadow hover:shadow-sm sm:p-8"
                 style={{ borderRadius: "var(--radius)" }}
               >
                 <div className="flex h-10 w-10 items-center justify-center rounded-full bg-teal/10">

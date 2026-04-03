@@ -61,27 +61,27 @@ export function Footer() {
             <p className="text-xs font-semibold uppercase tracking-widest text-white/50">
               Contact
             </p>
-            <ul className="mt-4 space-y-3">
-              <li className="flex items-center gap-2 text-sm text-white/70">
-                <Phone size={14} className="shrink-0" />
+            <ul className="mt-4 space-y-1">
+              <li>
                 <a
                   href={`tel:${company.phone.replace(/\D/g, "")}`}
-                  className="transition-colors hover:text-white"
+                  className="flex items-center gap-2.5 py-2 text-sm text-white/70 transition-colors hover:text-white"
                 >
+                  <Phone size={16} className="shrink-0" />
                   {company.phone}
                 </a>
               </li>
-              <li className="flex items-center gap-2 text-sm text-white/70">
-                <Mail size={14} className="shrink-0" />
+              <li>
                 <a
                   href={`mailto:${company.email}`}
-                  className="transition-colors hover:text-white"
+                  className="flex items-center gap-2.5 py-2 text-sm text-white/70 transition-colors hover:text-white"
                 >
+                  <Mail size={16} className="shrink-0" />
                   {company.email}
                 </a>
               </li>
-              <li className="flex items-center gap-2 text-sm text-white/70">
-                <MapPin size={14} className="shrink-0" />
+              <li className="flex items-center gap-2.5 py-2 text-sm text-white/70">
+                <MapPin size={16} className="shrink-0" />
                 <span>{company.serviceArea}</span>
               </li>
             </ul>

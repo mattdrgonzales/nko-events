@@ -150,7 +150,7 @@ export function QuoteForm() {
                   <div>
                     <label
                       htmlFor="name"
-                      className="mb-2 block text-[11px] font-medium uppercase tracking-[0.15em] text-muted"
+                      className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-muted"
                     >
                       Name
                     </label>
@@ -164,7 +164,7 @@ export function QuoteForm() {
                   <div>
                     <label
                       htmlFor="phone"
-                      className="mb-2 block text-[11px] font-medium uppercase tracking-[0.15em] text-muted"
+                      className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-muted"
                     >
                       Phone
                     </label>
@@ -181,7 +181,7 @@ export function QuoteForm() {
                 <div>
                   <label
                     htmlFor="email"
-                    className="mb-2 block text-[11px] font-medium uppercase tracking-[0.15em] text-muted"
+                    className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-muted"
                   >
                     Email
                   </label>
@@ -195,7 +195,7 @@ export function QuoteForm() {
 
                 {/* Services multi-select */}
                 <div>
-                  <p className="mb-3 text-[11px] font-medium uppercase tracking-[0.15em] text-muted">
+                  <p className="mb-3 text-xs font-medium uppercase tracking-[0.12em] text-muted">
                     Services Needed{" "}
                     <span className="normal-case tracking-normal text-muted/60">
                       (select all that apply)
@@ -258,7 +258,7 @@ export function QuoteForm() {
                 <div>
                   <label
                     htmlFor="event_address"
-                    className="mb-2 block text-[11px] font-medium uppercase tracking-[0.15em] text-muted"
+                    className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-muted"
                   >
                     Event Address / Venue
                   </label>
@@ -280,7 +280,7 @@ export function QuoteForm() {
                   <div>
                     <label
                       htmlFor="start_date"
-                      className="mb-2 block text-[11px] font-medium uppercase tracking-[0.15em] text-muted"
+                      className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-muted"
                     >
                       Start Date
                     </label>
@@ -299,7 +299,7 @@ export function QuoteForm() {
                   <div>
                     <label
                       htmlFor="end_date"
-                      className="mb-2 block text-[11px] font-medium uppercase tracking-[0.15em] text-muted"
+                      className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-muted"
                     >
                       End Date
                     </label>
@@ -321,7 +321,7 @@ export function QuoteForm() {
                 <div>
                   <label
                     htmlFor="time_frame"
-                    className="mb-2 block text-[11px] font-medium uppercase tracking-[0.15em] text-muted"
+                    className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-muted"
                   >
                     Hours Needed{" "}
                     <span className="normal-case tracking-normal text-muted/60">
@@ -339,7 +339,7 @@ export function QuoteForm() {
                 <div>
                   <label
                     htmlFor="message"
-                    className="mb-2 block text-[11px] font-medium uppercase tracking-[0.15em] text-muted"
+                    className="mb-2 block text-xs font-medium uppercase tracking-[0.12em] text-muted"
                   >
                     Additional Details{" "}
                     <span className="normal-case tracking-normal text-muted/60">
