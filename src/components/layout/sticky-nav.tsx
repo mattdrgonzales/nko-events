@@ -3,8 +3,9 @@
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import { navItems } from "@/data/nav-items";
+import { company } from "@/data/company";
 import { Button } from "@/components/ui/button";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Phone } from "lucide-react";
 
 export function StickyNav() {
   const [scrolled, setScrolled] = useState(false);
@@ -52,6 +53,13 @@ export function StickyNav() {
               {item.label}
             </a>
           ))}
+          <a
+            href={`tel:${company.phone.replace(/\D/g, "")}`}
+            className="flex items-center gap-1.5 text-sm font-medium text-white/70 transition-colors hover:text-white"
+          >
+            <Phone size={14} />
+            {company.phone}
+          </a>
           <Button
             asChild
             className="bg-cta text-cta-foreground hover:bg-cta/90 cursor-pointer"
