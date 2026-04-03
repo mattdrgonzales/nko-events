@@ -1,6 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
 import { quoteSchema } from "@/lib/validators";
-import { sendQuoteNotification } from "@/lib/email";
 
 export async function POST(request: NextRequest) {
   try {
@@ -14,10 +13,18 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Send email notification (non-blocking failure — still return success to user)
-    const emailSent = await sendQuoteNotification(result.data);
-    if (!emailSent) {
-      console.error("Email notification failed for:", result.data.email);
+    // Forward to Google Apps Script web app (writes to Sheet + sends email)
+    const sheetsUrl = process.env.GOOGLE_SHEETS_WEBHOOK_URL;
+    if (sheetsUrl) {
+      try {
+        await fetch(sheetsUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(result.data),
+        });
+      } catch (err) {
+        console.error("Google Sheets webhook failed:", err);
+      }
     }
 
     return NextResponse.json({ success: true });
