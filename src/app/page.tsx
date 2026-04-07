@@ -3,6 +3,7 @@ import { Hero } from "@/components/sections/hero";
 import { EventGallery } from "@/components/sections/event-gallery";
 import { Services } from "@/components/sections/services";
 import { WhyUs } from "@/components/sections/why-us";
+import { Testimonial } from "@/components/sections/testimonial";
 import { ServiceArea } from "@/components/sections/service-area";
 import { FAQ } from "@/components/sections/faq";
 import { QuoteForm } from "@/components/sections/quote-form";
@@ -20,6 +21,7 @@ export default function Home() {
         <EventGallery />
         <Services />
         <WhyUs />
+        <Testimonial />
         <ServiceArea />
         <FAQ />
         <QuoteForm />
